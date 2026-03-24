@@ -272,12 +272,20 @@ Zahtjevi F-01, F-02, F-03 i F-04 predstavljaju jezgru sustava i moraju biti real
 
 ---
 
-# 5. Skice zaslona - TODO
+# 5. Skice zaslona
+<img width="1441" height="813" alt="dashboard" src="https://github.com/user-attachments/assets/e8c404a4-6d91-428a-88d6-6a6eb838a85c" />
 
-> Skice zaslona bit će dodane naknadno u obliku wireframe dijagrama koji vizualiziraju glavne ekrane aplikacije:
-> - Početni zaslon / Dashboard (pregled iskorištenosti licenci)
-> - Popis licenci s filterima
-> - Obrazac za podnošenje zahtjeva za instalaciju
-> - Pregled i obrada zahtjeva (IT administrator)
-> - Statistički prikaz korištenja licenci
-> - Revizijski izvještaj
+<img width="1165" height="657" alt="licenses" src="https://github.com/user-attachments/assets/466931ed-640e-473a-ad3e-c450b821e1ea" />
+
+<img width="1573" height="889" alt="requests" src="https://github.com/user-attachments/assets/e26d2dd9-c74b-4b22-b4ee-3e80dec611f9" />
+
+<img width="1575" height="889" alt="create-request" src="https://github.com/user-attachments/assets/d24de4cf-64bf-4216-89c9-022b6accae65" />
+
+<img width="1311" height="741" alt="statistics" src="https://github.com/user-attachments/assets/b49e3732-8c50-47b6-b33b-4842651998c9" />
+
+<img width="1308" height="737" alt="reports" src="https://github.com/user-attachments/assets/f8f35f03-fb83-4383-bd5a-11ef7aaf4470" />
+
+
+
+
+
